@@ -2,6 +2,8 @@
 
 A responsive dictionary web app built with plain HTML, CSS and JavaScript. Look up an English word and get its part of speech, phonetic transcription, definition, example and audio pronunciation.
 
+**Live demo:** https://shubhamkr33142612.github.io/dictionary/
+
 ## Features
 
 - Word lookup via the [Free Dictionary API](https://dictionaryapi.dev/)
